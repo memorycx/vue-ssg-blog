@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# 内容构建产物
+src/generated/
+public/content-images/
+
+# 仅作参考的模板，不纳入站点仓库
+homepage-v5/
+
+# 设计参考 / 临时任务文件
+tem.md
+image.png
+image-1.png
+a.jpg
