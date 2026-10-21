@@ -2,9 +2,11 @@ export const site = {
   name: 'Chausin',
   title: 'Chausin',
   role: 'STUDENT / DEVELOPER',
-  tagline: '学生，写代码与文字。',
+  tagline: '文字印刻在生命里，代码运行于世界上。',
   description: 'Chausin 的个人主页，记录写过的文章、读过的书和做过的项目。',
-  intro: '我是Chausin，一名学生。这里记录我写过的文章、读过的书，以及做过的项目。',
+  intro: '我是Chausin，目前在读状态。这里记录我写过的文章、读过的书，以及做过的项目。',
+  introExtra: '除了写代码，阅读，还喜欢睡觉，打游戏，旅游。',
+  homeAbout: '用 Vue 3 + Vite 自己搭建，文章来自独立的 Markdown 仓库，部署在 Cloudflare Pages。',
   email: '',
   github: '',
   nav: [
@@ -15,10 +17,10 @@ export const site = {
   ],
   activities: [
     '正在重新搭建个人主页：Vue 3 + Vite + Markdown 内容仓库。',
-    '在整理 2025–2026 年的文章、阅读书单和项目记录。',
+    '优化ViliLink',
   ],
   preferences: [
-    '偏爱简单、开放、能长期维护的东西。',
+    '一个想着走遍世界的懒人',
     '正在练习把一件事从头到尾做完。',
   ],
   meta: [

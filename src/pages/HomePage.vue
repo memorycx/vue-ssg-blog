@@ -49,7 +49,7 @@ const latest = computed(() => content.articles[0])
             <h2 class="home-section-label">介绍</h2>
             <div class="home-section-body">
               <p>{{ site.intro }}</p>
-              <p>除了写代码，我也在记录日常、读书和理财。</p>
+              <p>{{ site.introExtra }}</p>
             </div>
           </section>
 
@@ -74,7 +74,7 @@ const latest = computed(() => content.articles[0])
           <section class="home-section">
             <h2 class="home-section-label">关于主页</h2>
             <div class="home-section-body">
-              <p>用 Vue 3 + Vite 自己搭建，文章来自独立的 Markdown 仓库，部署在 Cloudflare Pages。</p>
+              <p>{{ site.homeAbout }}</p>
               <p>
                 <RouterLink to="/about" class="home-inline-link">更多关于本站 →</RouterLink>
               </p>
